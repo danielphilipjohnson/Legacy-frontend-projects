@@ -11,3 +11,4 @@ Central hub for Daniel Philip Johnson's advanced CSS course projects, served via
 - [Twitch Clone](twitch-clone/) — Angular 1 + Bootstrap Twitch.tv clone
 - [freeCodeCamp Portfolio](ffc/) — HTML/CSS portfolio with about, work, and contact pages
 - [TypeScript Pokédex](pokemon-ts/) — Pokédex app (TypeScript, Bootstrap)
+- [Calculator](calculator/) — freeCodeCamp calculator (React)

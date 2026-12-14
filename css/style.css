@@ -72,6 +72,7 @@ body {
 .card--twitch:hover { border-color: #c084fc; }
 .card--ffc:hover { border-color: #f472b6; }
 .card--pokemon:hover { border-color: #facc15; }
+.card--calculator:hover { border-color: #fb923c; }
 
 .card__title {
     font-size: 1.5rem;
@@ -86,6 +87,7 @@ body {
 .card--twitch .card__title { color: #c084fc; }
 .card--ffc .card__title { color: #f472b6; }
 .card--pokemon .card__title { color: #facc15; }
+.card--calculator .card__title { color: #fb923c; }
 
 .card__desc {
     color: #94a3b8;
