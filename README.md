@@ -4,6 +4,6 @@ Central hub for Daniel Philip Johnson's advanced CSS course projects, served via
 
 ## Projects
 
-- [Trilo](https://danielphilipjohnson.github.io/trilo/) — Travel booking interface (Flexbox)
-- [Nexter](https://danielphilipjohnson.github.io/nexter/) — Real estate landing page (CSS Grid)
-- [Natours](https://danielphilipjohnson.github.io/natours/) — Tour company landing page (Sass, animations)
+- [Trilo](trilo/) — Travel booking interface (Flexbox)
+- [Nexter](nexter/) — Real estate landing page (CSS Grid)
+- [Natours](natours/) — Tour company landing page (Sass, animations)
