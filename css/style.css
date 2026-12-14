@@ -68,6 +68,8 @@ body {
 .card--trilo:hover { border-color: #f59e0b; }
 .card--nexter:hover { border-color: #38bdf8; }
 .card--natours:hover { border-color: #34d399; }
+.card--markdown:hover { border-color: #a78bfa; }
+.card--twitch:hover { border-color: #c084fc; }
 
 .card__title {
     font-size: 1.5rem;
@@ -78,6 +80,8 @@ body {
 .card--trilo .card__title { color: #f59e0b; }
 .card--nexter .card__title { color: #38bdf8; }
 .card--natours .card__title { color: #34d399; }
+.card--markdown .card__title { color: #a78bfa; }
+.card--twitch .card__title { color: #c084fc; }
 
 .card__desc {
     color: #94a3b8;

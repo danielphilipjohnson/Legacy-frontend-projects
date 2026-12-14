@@ -7,3 +7,5 @@ Central hub for Daniel Philip Johnson's advanced CSS course projects, served via
 - [Trilo](trilo/) — Travel booking interface (Flexbox)
 - [Nexter](nexter/) — Real estate landing page (CSS Grid)
 - [Natours](natours/) — Tour company landing page (Sass, animations)
+- [Markdown Previewer](markdown-previewer/) — freeCodeCamp live markdown editor (React)
+- [Twitch Clone](twitch-clone/) — Angular 1 + Bootstrap Twitch.tv clone
